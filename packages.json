@@ -1,0 +1,44 @@
+{
+  "packages": [
+    {
+      "name": "git",
+      "success": false
+    },
+    {
+      "name": "python",
+      "success": false
+    },
+    {
+      "name": "nodejs",
+      "success": false
+    },
+    {
+      "name": "curl",
+      "success": false
+    },
+    {
+      "name": "wget",
+      "success": false
+    },
+    {
+      "name": "nano",
+      "success": false
+    },
+    {
+      "name": "vim",
+      "success": false
+    },
+    {
+      "name": "openssh",
+      "success": false
+    },
+    {
+      "name": "clang",
+      "success": false
+    },
+    {
+      "name": "jq",
+      "success": false
+    }
+  ]
+}
