@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "packages": [
+    {
+      "name": "node-fetch",
+      "installed": false
+    },
+    {
+      "name": "firebase-tools",
+      "installed": false
+    },
+    {
+      "name": "wrangler",
+      "installed": false
+    }
+  ]
+}
